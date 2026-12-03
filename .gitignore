@@ -1,0 +1,13 @@
+# Android / Gradle
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+captures/
+.cxx/
+# Xcode / macOS
+xcuserdata/
+DerivedData/
+*.xcuserstate
+.DS_Store

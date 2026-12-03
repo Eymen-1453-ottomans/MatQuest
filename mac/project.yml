@@ -1,0 +1,22 @@
+# Yedek: .xcodeproj açılmazsa `brew install xcodegen && xcodegen` ile yeniden üretilir.
+name: MatQuest
+options:
+  bundleIdPrefix: com.matquest
+  deploymentTarget:
+    macOS: "26.0"
+targets:
+  MatQuest:
+    type: application
+    platform: macOS
+    sources: [MatQuest]
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.matquest.mac
+        GENERATE_INFOPLIST_FILE: YES
+        CODE_SIGN_ENTITLEMENTS: MatQuest.entitlements
+        INFOPLIST_KEY_CFBundleDisplayName: MatQuest
+        INFOPLIST_KEY_LSApplicationCategoryType: public.app-category.education
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SWIFT_VERSION: "5.0"
+        MARKETING_VERSION: "1.0"
+        CURRENT_PROJECT_VERSION: 1

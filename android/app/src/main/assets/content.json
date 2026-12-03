@@ -1,0 +1,1191 @@
+{
+ "continents": [
+  {
+   "id": "hazirlik",
+   "no": 0,
+   "name": "Başlangıç Adası",
+   "unit": "Hazırlık · 9. sınıftan gereken temeller",
+   "emoji": "🏝️",
+   "colors": [
+    "#0b3d4f",
+    "#0e7c86",
+    "#1fb5a8"
+   ],
+   "accent": "#5ef2d6",
+   "story": "Matematik gemin karaya oturdu. 10. sınıfa geçmeden önce elindeki aletleri bileyeceksin: işaretler, kesirler, üsler, denklem ve Pisagor. Hiç bilmiyorsan BURADAN başla!",
+   "gate": "Batık Gemi Sandığı",
+   "boss": {
+    "name": "Kaptan Kraken",
+    "emoji": "🐙",
+    "taunt": "Kollarımdan kaçamazsın, işlem önceliğini bilmeyen kaptan!"
+   },
+   "levels": [
+    {
+     "title": "Artı Eksi Savaşı",
+     "gens": [
+      "h_signs"
+     ]
+    },
+    {
+     "title": "İşlem Önceliği",
+     "gens": [
+      "h_order"
+     ]
+    },
+    {
+     "title": "Kesir Adası",
+     "gens": [
+      "h_frac"
+     ]
+    },
+    {
+     "title": "Üs Kulesi",
+     "gens": [
+      "h_pow"
+     ]
+    },
+    {
+     "title": "x'i Bul",
+     "gens": [
+      "h_lin"
+     ]
+    },
+    {
+     "title": "Pisagor Feneri",
+     "gens": [
+      "h_pyth"
+     ]
+    }
+   ],
+   "lesson": [
+    {
+     "id": "h1",
+     "title": "İşaret Kuralları",
+     "body": "Toplamada: işaretler AYNIYSA sayıları topla, işareti koru. FARKLIYSA büyükten küçüğü çıkar, büyük olanın işaretini al.\nÇarpma/bölmede: (+)(+) = +, (−)(−) = +, (+)(−) = −.",
+     "formula": "−3 + (−5) = −8    ·    −7 + 4 = −3    ·    (−2)(−6) = 12",
+     "example": "−9 + 12 → işaretler farklı → 12 − 9 = 3, büyük olan +12 → +3"
+    },
+    {
+     "id": "h2",
+     "title": "İşlem Önceliği",
+     "body": "Bir işlemde sıra her zaman aynıdır: 1) Parantez  2) Üs  3) Çarpma ve bölme (soldan sağa)  4) Toplama ve çıkarma (soldan sağa).",
+     "formula": "P → Ü → Ç/B → T/Ç",
+     "example": "2 + 3·4 = 2 + 12 = 14  (20 DEĞİL!)"
+    },
+    {
+     "id": "h3",
+     "title": "Kesirler",
+     "body": "Paydalar aynıysa sadece payları topla. Farklıysa önce paydaları eşitle. Çarpmada pay·pay, payda·payda. Bölmede ikinci kesri TERS çevir, çarp.",
+     "formula": "a/b + c/b = (a+c)/b    ·    (a/b) ÷ (c/d) = (a/b)·(d/c)",
+     "example": "1/2 + 1/3 = 3/6 + 2/6 = 5/6"
+    },
+    {
+     "id": "h4",
+     "title": "Üslü Sayılar",
+     "body": "aⁿ, a'yı n kez kendisiyle çarpmak demek. Sıfır hariç her sayının 0. kuvveti 1. Tabanlar aynıysa çarpmada üsler toplanır, bölmede çıkarılır.",
+     "formula": "a⁰ = 1   ·   aᵐ·aⁿ = aᵐ⁺ⁿ   ·   (−2)² = 4 ama −2² = −4",
+     "example": "2³ = 2·2·2 = 8"
+    },
+    {
+     "id": "h5",
+     "title": "Birinci Dereceden Denklem",
+     "body": "Amaç x'i tek başına bırakmak. Karşıya geçen terimin işareti değişir. En son x'in katsayısına bölersin.",
+     "formula": "ax + b = c  →  x = (c − b) / a",
+     "example": "3x + 5 = 20 → 3x = 15 → x = 5"
+    },
+    {
+     "id": "h6",
+     "title": "Pisagor Bağıntısı",
+     "body": "Dik üçgende 90°'nin karşısındaki en uzun kenara HİPOTENÜS denir. İki dik kenarın kareleri toplamı hipotenüsün karesine eşittir. 10. sınıf trigonometrisinin temeli budur!",
+     "formula": "a² + b² = c²    ·   Ünlü üçlüler: 3-4-5, 5-12-13, 8-15-17",
+     "example": "Dik kenarlar 6 ve 8 → c² = 36 + 64 = 100 → c = 10"
+    }
+   ],
+   "riddles": [
+    {
+     "story": "Sandığın üstünde paslı bir yazı: 'Beni açmak isteyen, işlemleri doğru sırayla yapsın.'",
+     "q": "Şifre = 8 + 2 · (6 − 1)² − 10",
+     "a": 48,
+     "hint": "Önce parantez: 6 − 1 = 5, sonra üs: 5² = 25",
+     "sol": "6 − 1 = 5 → 5² = 25 → 2·25 = 50 → 8 + 50 − 10 = 48"
+    },
+    {
+     "story": "Sandığın iç kapağında ikinci kilit: 'Gizli sayıyı bul.'",
+     "q": "Bir sayının 4 katının 7 fazlası 39 ediyor. Şifre o sayı.",
+     "a": 8,
+     "hint": "4x + 7 = 39 denklemini kur",
+     "sol": "4x + 7 = 39 → 4x = 32 → x = 8"
+    }
+   ],
+   "outcomes": [
+    "Tam sayılarla dört işlem yapar, işaret kurallarını uygular.",
+    "İşlem önceliğine uyarak hesap yapar.",
+    "Kesirler ve üslü ifadelerle işlem yapar.",
+    "Birinci dereceden denklemleri çözer.",
+    "Dik üçgende Pisagor bağıntısını kullanır."
+   ],
+   "single": true
+  },
+  {
+   "id": "geometri",
+   "no": 1,
+   "name": "Cami Avlusu",
+   "unit": "Tema 1 · Geometrik Şekiller",
+   "emoji": "🕌",
+   "colors": [
+    "#0b2545",
+    "#13456b",
+    "#2a9d8f"
+   ],
+   "accent": "#7ee8c7",
+   "story": "Tarihî caminin çinilerindeki desenler çalınmış! Ustalar desenleri üçgenlerle çizmişti. Dik üçgenin sırlarını (sin, cos, tan), açıortayı, kenarortayı ve alanı öğrenip desenleri geri kazan.",
+   "gate": "Çini Kapı",
+   "boss": {
+    "name": "Desen Hırsızı",
+    "emoji": "🥷",
+    "taunt": "Bu çinilerin açısını hesaplayamazsın, onları bende bırak!"
+   },
+   "levels": [
+    {
+     "title": "Dik Üçgen Oranları",
+     "gens": [
+      "g_trig"
+     ]
+    },
+    {
+     "title": "Özel Açılar 30-45-60",
+     "gens": [
+      "g_special"
+     ]
+    },
+    {
+     "title": "Açıortay & Kenarortay",
+     "gens": [
+      "g_aux"
+     ]
+    },
+    {
+     "title": "Üçgende Alan",
+     "gens": [
+      "g_area"
+     ]
+    },
+    {
+     "title": "Sinüs & Kosinüs Teoremi",
+     "gens": [
+      "g_law"
+     ]
+    }
+   ],
+   "lesson": [
+    {
+     "id": "geo1",
+     "title": "Dik Üçgenin Kenar İsimleri",
+     "body": "Dik üçgende 90°'nin karşısı HİPOTENÜS (en uzun). Bir dar açıya (A) göre: açının KARŞISINDAKİ kenar 'karşı', açıya YAPIŞIK olan dik kenar 'komşu' kenardır. Hangi açıya baktığına göre karşı/komşu yer değiştirir!",
+     "formula": "A açısı için:  karşı = A'yı görmeyen dik kenar  ·  komşu = A'ya değen dik kenar",
+     "example": "m(C) = 90°, A'ya göre: karşı = |BC|, komşu = |AC|, hipotenüs = |AB|"
+    },
+    {
+     "id": "geo2",
+     "title": "sin · cos · tan · cot",
+     "body": "Bu dört oran, dik üçgende kenarların birbirine oranıdır. Ezber cümlesi: 'SİN = Karşı / Hipotenüs, COS = Komşu / Hipotenüs, TAN = Karşı / Komşu, COT = Komşu / Karşı'. tan ile cot birbirinin tersidir.",
+     "formula": "sin A = karşı/hip   cos A = komşu/hip   tan A = karşı/komşu   cot A = komşu/karşı",
+     "example": "3-4-5 üçgeninde A'nın karşısı 3 → sin A = 3/5, cos A = 4/5, tan A = 3/4"
+    },
+    {
+     "id": "geo3",
+     "title": "Özel Açılar (30°, 45°, 60°)",
+     "body": "Bu açıların oranları hep aynıdır, ezberlemek işini çok kolaylaştırır. İpucu: sin değerleri 30→60 artar (1/2, √2/2, √3/2), cos değerleri aynı sayılar ters sırayla.",
+     "formula": "sin: 1/2, √2/2, √3/2  ·  cos: √3/2, √2/2, 1/2  ·  tan: √3/3, 1, √3",
+     "example": "sin 30° = 1/2  ·  tan 45° = 1  ·  cos 60° = 1/2"
+    },
+    {
+     "id": "geo4",
+     "title": "Trigonometrik Özdeşlikler",
+     "body": "Her açı için sin² + cos² = 1 (Pisagor'dan gelir). Toplamı 90° olan iki açıya TÜMLER açı denir: birinin sin'i diğerinin cos'una eşittir.",
+     "formula": "sin²x + cos²x = 1   ·   sin x = cos(90° − x)   ·   tan x · cot x = 1",
+     "example": "sin 20° = cos 70°  ·  sin²35° + cos²35° = 1"
+    },
+    {
+     "id": "geo5",
+     "title": "Üçgenin Yardımcı Elemanları",
+     "body": "AÇIORTAY: açıyı iki eş parçaya böler. KENARORTAY: köşeyi karşı kenarın ORTA noktasına bağlar. YÜKSEKLİK: köşeden karşı kenara DİK iner. KENAR ORTA DİKME: kenarın ortasından dik çıkar.",
+     "formula": "Dik üçgende hipotenüse ait kenarortay = hipotenüs / 2",
+     "example": "Hipotenüs 10 → hipotenüse ait kenarortay 5"
+    },
+    {
+     "id": "geo6",
+     "title": "Ağırlık Merkezi & Açıortay Teoremi",
+     "body": "Üç kenarortayın kesiştiği nokta AĞIRLIK MERKEZİ (G). G her kenarortayı köşeden 2, kenardan 1 parça olacak şekilde böler. İç açıortay ise karşı kenarı, yanındaki kenarların oranında böler.",
+     "formula": "|AG| : |GD| = 2 : 1   ·   |BD| / |DC| = |AB| / |AC|",
+     "example": "Kenarortay 12 → |AG| = 8, |GD| = 4"
+    },
+    {
+     "id": "geo7",
+     "title": "Üçgende Alan",
+     "body": "Alan = taban × o tabana ait yükseklik ÷ 2. İki kenar ve aradaki açı biliniyorsa sinüslü formül kullanılır. Taban k katına çıkarsa alan da k katına çıkar.",
+     "formula": "A = a·h / 2    ·    A = ½ · b · c · sin A",
+     "example": "b = 6, c = 8, A = 30° → ½·6·8·½ = 12"
+    },
+    {
+     "id": "geo8",
+     "title": "Sinüs Teoremi",
+     "body": "Her üçgende bir kenarın, karşısındaki açının sinüsüne oranı SABİTTİR ve çevrel çemberin çapına (2R) eşittir. Büyük açının karşısında büyük kenar bulunur.",
+     "formula": "a / sin A = b / sin B = c / sin C = 2R",
+     "example": "a = 10, A = 30° → 10 / (1/2) = 20 = 2R → R = 10"
+    },
+    {
+     "id": "geo9",
+     "title": "Kosinüs Teoremi",
+     "body": "İki kenar ve ARALARINDAKİ açı biliniyorsa üçüncü kenar bulunur. A = 90° olursa cos 90° = 0 ve Pisagor'a dönüşür!",
+     "formula": "a² = b² + c² − 2·b·c·cos A    (cos 60° = 1/2, cos 120° = −1/2)",
+     "example": "b = 3, c = 8, A = 60° → a² = 9 + 64 − 24 = 49 → a = 7"
+    }
+   ],
+   "riddles": [
+    {
+     "story": "Avludaki minarenin gölgesi yerde 30 metre. Güneş ışınları yerle 45° açı yapıyor. Kapıda yazı: 'Minarenin boyu şifredir.'",
+     "q": "Minarenin boyu kaç metre?",
+     "a": 30,
+     "hint": "tan 45° = boy / gölge ve tan 45° = 1",
+     "sol": "tan 45° = h / 30 → 1 = h / 30 → h = 30"
+    },
+    {
+     "story": "Çini kapının iç kilidinde dik üçgen biçiminde bir desen var. Hipotenüs 26 cm, bir dik kenar 10 cm.",
+     "q": "Diğer dik kenar kaç cm?",
+     "a": 24,
+     "hint": "26² − 10² = ?",
+     "sol": "676 − 100 = 576 → √576 = 24"
+    }
+   ],
+   "outcomes": [
+    "Dik üçgende dar açıların trigonometrik oranlarını (sin, cos, tan, cot) hesaplar.",
+    "30°, 45°, 60° özel açılarının oranlarını ve temel özdeşlikleri kullanır.",
+    "Üçgende açıortay, kenarortay, yükseklik ve ağırlık merkezi ile ilgili problemleri çözer.",
+    "Üçgenin alanını farklı yollarla hesaplar, alan değişimini yorumlar.",
+    "Sinüs ve kosinüs teoremlerini problemlerde kullanır."
+   ],
+   "single": false
+  },
+  {
+   "id": "istatistik",
+   "no": 2,
+   "name": "Rasathane Kulesi",
+   "unit": "Tema 2 · İstatistiksel Araştırma Süreci",
+   "emoji": "🔭",
+   "colors": [
+    "#0a1030",
+    "#1f3a6e",
+    "#3fa9c9"
+   ],
+   "accent": "#9ee7ff",
+   "story": "Rasathanedeki gözlem kayıtları karıştırılmış, biri sahte veri yaymış! İki yönlü tabloları okuyup oranları karşılaştırarak gerçeği ortaya çıkar.",
+   "gate": "Teleskop Kilidi",
+   "boss": {
+    "name": "Sahte Veri Baykuşu",
+    "emoji": "🦉",
+    "taunt": "Benim tablolarımda her şey doğru görünür... hu hu!"
+   },
+   "levels": [
+    {
+     "title": "Araştırma Süreci",
+     "gens": [
+      "st_concept"
+     ]
+    },
+    {
+     "title": "İki Yönlü Tablo",
+     "gens": [
+      "st_table"
+     ]
+    },
+    {
+     "title": "Göreli Sıklık",
+     "gens": [
+      "st_rel"
+     ]
+    },
+    {
+     "title": "İlişki Var mı?",
+     "gens": [
+      "st_assoc"
+     ]
+    }
+   ],
+   "lesson": [
+    {
+     "id": "ist1",
+     "title": "İstatistiksel Araştırma Süreci",
+     "body": "Bir araştırma 4 adımda yapılır: 1) Araştırma SORUSU oluştur  2) Veri toplamayı PLANLA (kime, nasıl soracağız?)  3) Veriyi ANALİZ et (tablo, grafik)  4) Sonucu YORUMLA.",
+     "formula": "Soru → Plan → Veri → Analiz → Yorum",
+     "example": "'Kızlar mı erkekler mi daha çok kitap okuyor?' iyi bir araştırma sorusudur."
+    },
+    {
+     "id": "ist2",
+     "title": "Kategorik ve Sayısal Değişken",
+     "body": "KATEGORİK değişken bir grup/etiket belirtir (cinsiyet, takım, göz rengi). SAYISAL değişken ölçülür veya sayılır (boy, puan, süre). Bu temada iki KATEGORİK değişken inceleriz.",
+     "formula": "Kategorik: Evet/Hayır, Kız/Erkek   ·   Sayısal: 165 cm, 85 puan",
+     "example": "'Spor yapıyor mu?' → kategorik"
+    },
+    {
+     "id": "ist3",
+     "title": "İki Yönlü Tablo",
+     "body": "İki kategorik değişkeni aynı anda gösterir: satırlar bir değişken, sütunlar diğeri. Satır ve sütun TOPLAMLARI sağda ve altta yazılır. Eksik hücre, toplamdan çıkararak bulunur.",
+     "formula": "hücre = satır toplamı − satırdaki diğer hücreler",
+     "example": "Kız: 12 spor, ? spor değil, toplam 30 → ? = 18"
+    },
+    {
+     "id": "ist4",
+     "title": "Göreli ve Koşullu Göreli Sıklık",
+     "body": "GÖRELİ SIKLIK = parça / genel toplam. KOŞULLU göreli sıklık = bir grubun İÇİNDEKİ oran: payda sadece o grubun toplamıdır. 'Kızların kaçta kaçı...' → koşullu!",
+     "formula": "göreli = hücre / N    ·    koşullu = hücre / satır (veya sütun) toplamı",
+     "example": "30 kızın 12'si spor yapıyor → 12/30 = %40"
+    },
+    {
+     "id": "ist5",
+     "title": "İlişkililik ve Kümeli Sütun Grafiği",
+     "body": "Gruplar farklı büyüklükteyse SAYILARI değil ORANLARI karşılaştır. Koşullu oranlar gruplar arasında belirgin farklıysa değişkenler İLİŞKİLİ, eşitse ilişkisizdir. İki kategorik değişken kümeli sütun grafiğiyle gösterilir. Ama dikkat: ilişki, neden-sonuç demek DEĞİLDİR!",
+     "formula": "oran₁ ≈ oran₂ → ilişki yok    ·    oran₁ ≠ oran₂ → ilişki var",
+     "example": "Kızlarda %40, erkeklerde %40 → ilişki yok"
+    },
+    {
+     "id": "ist6",
+     "title": "Yanlılık (Taraflılık)",
+     "body": "Örneklem tüm grubu temsil etmiyorsa (sadece basketbol takımına sormak gibi) ya da soru yönlendiriciyse ('Sen de sevmiyorsun, değil mi?') sonuç YANLI olur. Çok küçük gruplardan genelleme yapılmaz.",
+     "formula": "Temsil eden + yeterince büyük + yönlendirmesiz örneklem = güvenilir sonuç",
+     "example": "Okul anketi için her sınıftan rastgele öğrenci seç."
+    }
+   ],
+   "riddles": [
+    {
+     "story": "Teleskop günlüğü: 'Açık havada yapılan 40 gözlemin 32'si başarılı.' Kilidin ekranında % işareti yanıp sönüyor.",
+     "q": "Açık havada başarı yüzdesi kaçtır?",
+     "a": 80,
+     "hint": "32 / 40 = ? → yüzdeye çevir",
+     "sol": "32/40 = 0,8 → %80"
+    },
+    {
+     "story": "İkinci satır: 'Bulutlu havada yapılan 25 gözlemin 5'i başarılı.'",
+     "q": "Bulutlu havada başarı yüzdesi kaçtır?",
+     "a": 20,
+     "hint": "5 / 25 = ?",
+     "sol": "5/25 = 0,2 → %20  (Hava durumu ile başarı İLİŞKİLİ: %80 ≠ %20)"
+    }
+   ],
+   "outcomes": [
+    "İki kategorik değişken içeren bir araştırma sorusu oluşturur ve veri toplama sürecini planlar.",
+    "İki yönlü tabloyu okur, eksik değerleri tamamlar.",
+    "Göreli ve koşullu göreli sıklıkları hesaplar.",
+    "Kümeli sütun grafiği ve koşullu oranlarla değişkenler arası ilişkiyi yorumlar.",
+    "Araştırmalardaki yanlılık kaynaklarını fark eder."
+   ],
+   "single": false
+  },
+  {
+   "id": "sayilar",
+   "no": 3,
+   "name": "Antik Tapınak",
+   "unit": "Tema 3 · Sayılar",
+   "emoji": "🏛️",
+   "colors": [
+    "#3b2a12",
+    "#8a6420",
+    "#d9a441"
+   ],
+   "accent": "#ffd46b",
+   "story": "Antik tapınağın kapıları asal sayılarla mühürlenmiş. Sayıları asal çarpanlarına ayır, EBOB-EKOK'u bul, kalanları hesapla ve labirentin efendisine ulaş.",
+   "gate": "Tapınak Kapısı",
+   "boss": {
+    "name": "Minotor",
+    "emoji": "🐂",
+    "taunt": "Labirentimdeki sayıları çarpanlarına ayıramazsın!"
+   },
+   "levels": [
+    {
+     "title": "Asal Çarpanlar",
+     "gens": [
+      "n_prime"
+     ]
+    },
+    {
+     "title": "Bölen Sayısı",
+     "gens": [
+      "n_div"
+     ]
+    },
+    {
+     "title": "EBOB & EKOK",
+     "gens": [
+      "n_gcd"
+     ]
+    },
+    {
+     "title": "Bölünebilme Kuralları",
+     "gens": [
+      "n_divrule"
+     ]
+    },
+    {
+     "title": "Kalan Bulma",
+     "gens": [
+      "n_rem"
+     ]
+    }
+   ],
+   "lesson": [
+    {
+     "id": "sy1",
+     "title": "Asal Sayılar",
+     "body": "Sadece 1'e ve kendisine bölünebilen, 1'den büyük sayılara ASAL denir. 1 asal DEĞİLDİR. 2 tek çift asaldır.",
+     "formula": "2, 3, 5, 7, 11, 13, 17, 19, 23, 29, ...",
+     "example": "9 asal değil (3'e bölünür) · 13 asal"
+    },
+    {
+     "id": "sy2",
+     "title": "Asal Çarpanlara Ayırma",
+     "body": "Sayıyı sürekli EN KÜÇÜK asala böl, 1 kalana kadar devam et. Her sayının asal çarpanlara ayrılışı TEKTİR. Bir sayının tam kare olması için tüm üsler çift olmalıdır.",
+     "formula": "72 = 2³ · 3²    ·    asal çarpanlar kümesi {2, 3}",
+     "example": "60 → 2·30 → 2·2·15 → 2·2·3·5 = 2²·3·5"
+    },
+    {
+     "id": "sy3",
+     "title": "Bölen Sayısı",
+     "body": "N = aˣ · bʸ · cᶻ ise pozitif bölen sayısı üslerin birer fazlasının çarpımıdır. Tam sayı bölen sayısı bunun 2 katıdır (negatifler de var).",
+     "formula": "pozitif bölen = (x+1)(y+1)(z+1)    ·    tam sayı bölen = 2 × pozitif",
+     "example": "12 = 2²·3 → (2+1)(1+1) = 6 bölen: 1,2,3,4,6,12"
+    },
+    {
+     "id": "sy4",
+     "title": "EBOB ve EKOK",
+     "body": "EBOB: iki sayıyı da bölen EN BÜYÜK sayı (ortak asalların KÜÇÜK üslüleri). EKOK: iki sayının da katı olan EN KÜÇÜK sayı (tüm asalların BÜYÜK üslüleri). 'En büyük eş parça' → EBOB, 'ilk kez birlikte' → EKOK.",
+     "formula": "EBOB(a,b) · EKOK(a,b) = a · b",
+     "example": "12 = 2²·3, 18 = 2·3² → EBOB = 2·3 = 6, EKOK = 2²·3² = 36"
+    },
+    {
+     "id": "sy5",
+     "title": "Bölünebilme Kuralları",
+     "body": "2: son basamak çift · 3: rakamlar toplamı 3'ün katı · 4: son iki basamak 4'ün katı · 5: son basamak 0/5 · 6: hem 2 hem 3 · 9: rakamlar toplamı 9'un katı · 10: son basamak 0.",
+     "formula": "9'a bölümden kalan = rakamlar toplamının 9'a bölümünden kalan",
+     "example": "4527 → 4+5+2+7 = 18 → 9'a tam bölünür"
+    },
+    {
+     "id": "sy6",
+     "title": "Bölme ve Kalan",
+     "body": "Bölünen = Bölen · Bölüm + Kalan. Kalan her zaman bölenden küçüktür. Kalan sorularında sayının yerine KALANI yazabilirsin. Aynı kalanı veren sayı: EKOK + kalan.",
+     "formula": "a = b·q + r   (0 ≤ r < b)",
+     "example": "x'in 5'e bölümünden kalan 3 → 2x + 1 → 2·3 + 1 = 7 → kalan 2"
+    }
+   ],
+   "riddles": [
+    {
+     "story": "Tapınak kapısında 12 ve 18 uzunluğunda iki altın çubuk var. 'İkisini de artık kalmadan eşit ve en uzun parçalara böl.'",
+     "q": "Bir parçanın uzunluğu kaçtır?",
+     "a": 6,
+     "hint": "En büyük ortak bölen → EBOB",
+     "sol": "EBOB(12, 18) = 6"
+    },
+    {
+     "story": "İçeride üç meşale 4, 6 ve 10 dakikada bir yanıp sönüyor. Şu an üçü birlikte yandı.",
+     "q": "En az kaç dakika sonra yine birlikte yanarlar?",
+     "a": 60,
+     "hint": "Hepsinin ortak katı → EKOK",
+     "sol": "EKOK(4, 6, 10) = 2²·3·5 = 60"
+    }
+   ],
+   "outcomes": [
+    "Doğal sayıları asal çarpanlarına ayırır.",
+    "Bir doğal sayının pozitif ve tam sayı bölenlerinin sayısını bulur.",
+    "EBOB ve EKOK'u hesaplar ve günlük hayat problemlerinde kullanır.",
+    "Bölünebilme kurallarını uygular.",
+    "Bölme işleminde kalanla ilgili problemleri çözer."
+   ],
+   "single": false
+  },
+  {
+   "id": "fonksiyon",
+   "no": 4,
+   "name": "Neon Şehir",
+   "unit": "Tema 4 · Nicelikler ve Değişimler",
+   "emoji": "🌃",
+   "colors": [
+    "#0d0221",
+    "#3b0a6b",
+    "#ff2e97"
+   ],
+   "accent": "#ff6ad5",
+   "story": "Neon Şehir'in tüm ekranlarını bir virüs ele geçirdi: grafikler bozuldu, fonksiyonlar tersine döndü! Fonksiyonların nasıl değiştiğini (artan, azalan, parabol, karekök, 1/x) çözerek şehri yeniden başlat.",
+   "gate": "Firewall Terminali",
+   "boss": {
+    "name": "Glitch Virüs",
+    "emoji": "👾",
+    "taunt": "01100110 — fonksiyonun tersini bulamazsın!"
+   },
+   "levels": [
+    {
+     "title": "Fonksiyon Nedir?",
+     "gens": [
+      "f_eval",
+      "f_ops"
+     ]
+    },
+    {
+     "title": "Artan-Azalan · Tek-Çift",
+     "gens": [
+      "f_qual"
+     ]
+    },
+    {
+     "title": "Grafik Okuma",
+     "gens": [
+      "f_graph"
+     ]
+    },
+    {
+     "title": "Karesel Fonksiyon (Parabol)",
+     "gens": [
+      "fq_parab"
+     ]
+    },
+    {
+     "title": "Karekök Fonksiyonu",
+     "gens": [
+      "fq_sqrt"
+     ]
+    },
+    {
+     "title": "Rasyonel Fonksiyon 1/x",
+     "gens": [
+      "fq_rat"
+     ]
+    },
+    {
+     "title": "Ters Fonksiyon",
+     "gens": [
+      "f_inv",
+      "fq_inv"
+     ]
+    },
+    {
+     "title": "Denklem & Eşitsizlik",
+     "gens": [
+      "fq_eq"
+     ]
+    }
+   ],
+   "lesson": [
+    {
+     "id": "fn1",
+     "title": "Fonksiyon Nedir?",
+     "body": "Fonksiyon bir MAKİNEDİR: içine bir x atarsın, kurala göre TEK bir sonuç f(x) çıkar. f(3) demek 'x yerine 3 yaz' demektir. Girebilecek x'ler TANIM kümesi, çıkan sonuçlar GÖRÜNTÜ kümesidir.",
+     "formula": "f(x) = 2x + 1  →  f(3) = 2·3 + 1 = 7",
+     "example": "f(x) = x² − 1 → f(−2) = 4 − 1 = 3"
+    },
+    {
+     "id": "fn2",
+     "title": "Artan, Azalan, Maksimum, Minimum",
+     "body": "x büyüdükçe f(x) de büyüyorsa ARTAN, küçülüyorsa AZALAN. f(x) = ax + b'de a > 0 ise artan, a < 0 ise azalan. Grafiğin en yüksek noktası MAKSİMUM, en düşük noktası MİNİMUM, x eksenini kestiği yerler SIFIRLAR.",
+     "formula": "a > 0 → ↗ artan   ·   a < 0 → ↘ azalan   ·   sıfır: f(x) = 0",
+     "example": "f(x) = −3x + 2 → a = −3 → azalan"
+    },
+    {
+     "id": "fn3",
+     "title": "Tek ve Çift Fonksiyon",
+     "body": "x yerine −x yaz. Sonuç DEĞİŞMİYORSA çift (grafik y eksenine göre simetrik). Sonuç tam TERSİNE dönüyorsa tek (orijine göre simetrik).",
+     "formula": "Çift: f(−x) = f(x)   ·   Tek: f(−x) = −f(x)",
+     "example": "x² çift · x³ tek · x + 1 ne tek ne çift"
+    },
+    {
+     "id": "fn4",
+     "title": "Karesel Fonksiyon (Parabol)",
+     "body": "f(x) = x² grafiği U şeklindedir (parabol). f(x) = a(x − r)² + k biçiminde TEPE noktası (r, k)'dır. a > 0 ise kollar yukarı → k EN KÜÇÜK değer. a < 0 ise kollar aşağı → k EN BÜYÜK değer. Simetri ekseni x = r.",
+     "formula": "f(x) = a(x − r)² + k   →   tepe (r, k)   ·   x² + bx + c'de tepe x = −b/2",
+     "example": "f(x) = (x − 3)² + 5 → tepe (3, 5), en küçük değer 5"
+    },
+    {
+     "id": "fn5",
+     "title": "Grafik Ötelemeleri",
+     "body": "f(x − r): grafik r birim SAĞA kayar. f(x + r): SOLA. f(x) + k: k birim YUKARI. f(x) − k: AŞAĞI. a·f(x): dikey uzar (a < 0 ise ters döner).",
+     "formula": "x² → (x − 2)² + 3 : 2 sağa, 3 yukarı",
+     "example": "√x → √(x + 1): 1 birim sola"
+    },
+    {
+     "id": "fn6",
+     "title": "Karekök Fonksiyonu",
+     "body": "f(x) = √x sadece x ≥ 0 için tanımlıdır (negatifin karekökü yok). Sonucu da hep ≥ 0. f(x) = √(x − a) + k için tanım x ≥ a, görüntü f(x) ≥ k.",
+     "formula": "√(içi) → içi ≥ 0",
+     "example": "√(x − 4) → x ≥ 4 · √9 = 3"
+    },
+    {
+     "id": "fn7",
+     "title": "Rasyonel Fonksiyon (1/x)",
+     "body": "f(x) = 1/x'te payda 0 olamaz → x = 0'da TANIMSIZ. 1/x hiçbir zaman 0 olmaz → görüntüde 0 yok. f(x) = a/(x − r) + k için x ≠ r ve f(x) ≠ k.",
+     "formula": "a/(x − r) + k :  tanım ℝ − {r},  görüntü ℝ − {k}",
+     "example": "f(x) = 2/(x − 3) + 1 → x = 3'te tanımsız"
+    },
+    {
+     "id": "fn8",
+     "title": "Ters Fonksiyon",
+     "body": "f, x'i y'ye götürüyorsa f⁻¹, y'yi geri x'e götürür. Bulmak için: y = f(x) yaz, x'i yalnız bırak, sonra x ile y'nin yerini değiştir. f⁻¹(a) = b ⇔ f(b) = a.",
+     "formula": "f(x) = 2x + 6 → x = (y − 6)/2 → f⁻¹(x) = (x − 6)/2",
+     "example": "f(x) = √(x − 1) → f⁻¹(3) = ? → √(t − 1) = 3 → t = 10"
+    },
+    {
+     "id": "fn9",
+     "title": "Denklem ve Eşitsizlik",
+     "body": "√ varsa iki tarafın karesini al ve sonucu kontrol et. Kesirde içler-dışlar çarpımı yap. (x − r)² ≤ m² ise −m ≤ x − r ≤ m.",
+     "formula": "√(x − a) = b → x = a + b²   ·   x² ≤ m² ⇔ −m ≤ x ≤ m",
+     "example": "√(x − 2) = 3 → x − 2 = 9 → x = 11"
+    }
+   ],
+   "riddles": [
+    {
+     "story": "Firewall terminali bir fonksiyon gösteriyor: f(x) = (x − 4)² + 11. 'Sistemi açmak için fonksiyonun EN KÜÇÜK değerini gir.'",
+     "q": "f(x)'in en küçük değeri kaçtır?",
+     "a": 11,
+     "hint": "(x − 4)² en az 0 olabilir",
+     "sol": "(x − 4)² ≥ 0 → en küçük değer 0 + 11 = 11 (x = 4'te)"
+    },
+    {
+     "story": "İkinci katman: 'f(x) = 5x + 10 şifreleme fonksiyonu. Çıktı 60 geldi. Girdiyi bul.'",
+     "q": "f⁻¹(60) = ?",
+     "a": 10,
+     "hint": "5x + 10 = 60 çöz",
+     "sol": "5x + 10 = 60 → 5x = 50 → x = 10"
+    }
+   ],
+   "outcomes": [
+    "Fonksiyonların tanım ve görüntü kümesini, artan-azalan olduğu aralıkları, maksimum-minimum ve sıfırlarını yorumlar.",
+    "Tek ve çift fonksiyonları ayırt eder.",
+    "Karesel fonksiyon f(x) = a(x − r)² + k ile karekök ve rasyonel (1/x) fonksiyonları inceler.",
+    "Fonksiyon grafiklerinin ötelemelerini yorumlar.",
+    "Bir fonksiyonun tersini bulur ve ters fonksiyon değerlerini hesaplar.",
+    "Fonksiyonlarla kurulan denklem ve eşitsizlikleri çözer."
+   ],
+   "single": false
+  },
+  {
+   "id": "sayma",
+   "no": 5,
+   "name": "Kristal Mağara",
+   "unit": "Tema 5 · Sayma, Algoritma ve Bilişim",
+   "emoji": "💎",
+   "colors": [
+    "#1a0f3d",
+    "#4b2a8a",
+    "#2fb3d9"
+   ],
+   "accent": "#b48cff",
+   "story": "Kristal mağarayı koruyan robot, sadece doğru SAYAN ve algoritmasını adım adım İZLEYEBİLENLERE yol veriyor. Saymayı ve kod okumayı öğren!",
+   "gate": "Kristal Kilit",
+   "boss": {
+    "name": "Kristal Robot",
+    "emoji": "🤖",
+    "taunt": "HATA 404: Senin algoritman bulunamadı!"
+   },
+   "levels": [
+    {
+     "title": "VE mi VEYA mı?",
+     "gens": [
+      "s_rule"
+     ]
+    },
+    {
+     "title": "Faktöriyel",
+     "gens": [
+      "s_fact"
+     ]
+    },
+    {
+     "title": "Sıralama",
+     "gens": [
+      "s_perm",
+      "s_rep"
+     ]
+    },
+    {
+     "title": "Rakam Mührü",
+     "gens": [
+      "s_digits"
+     ]
+    },
+    {
+     "title": "Seçme (Kombinasyon)",
+     "gens": [
+      "c_comb",
+      "c_select"
+     ]
+    },
+    {
+     "title": "Algoritma İzleme",
+     "gens": [
+      "al_trace"
+     ]
+    },
+    {
+     "title": "Algoritma Kurma",
+     "gens": [
+      "al_build"
+     ]
+    }
+   ],
+   "lesson": [
+    {
+     "id": "say1",
+     "title": "Toplama ve Çarpma Yoluyla Sayma",
+     "body": "İki iş BİRLİKTE yapılıyorsa ('VE') seçenek sayıları ÇARPILIR. Sadece BİRİ yapılıyorsa ('VEYA') TOPLANIR.",
+     "formula": "VE → ×     VEYA → +",
+     "example": "3 gömlek VE 2 pantolon → 6 kombin · 3 gömlek VEYA 2 pantolondan bir parça → 5"
+    },
+    {
+     "id": "say2",
+     "title": "Faktöriyel (n!)",
+     "body": "1'den n'ye kadar sayıların çarpımı. n farklı şeyi yan yana dizmenin yolu n!'dir.",
+     "formula": "n! = n·(n−1)·…·2·1     0! = 1! = 1",
+     "example": "4! = 24  ·  6!/4! = 6·5 = 30"
+    },
+    {
+     "id": "say3",
+     "title": "Sıralama (Permütasyon)",
+     "body": "Sıra önemliyse (sandalye, birinci-ikinci, şifre) sıralama sayısı kullanılır. n kişiden r tanesini sıralamak: n'den başlayıp r tane azalan sayı çarp. Aynı harfler varsa tekrar sayılarının faktöriyeline böl.",
+     "formula": "P(n, r) = n! / (n − r)!   ·   tekrarlı: n! / (a!·b!)",
+     "example": "5 kişi 2 sandalyeye: 5·4 = 20 · ANNE: 4!/2! = 12"
+    },
+    {
+     "id": "say4",
+     "title": "Rakamlarla Sayı Yazma",
+     "body": "Her basamağa kaç rakam gelebileceğini yaz ve çarp. 0 en başa gelemez! 'Rakamları farklı' diyorsa her basamakta seçenek bir azalır.",
+     "formula": "_ _ _  → her kutuya seçenek sayısı → çarp",
+     "example": "{0,1,2,3} ile rakamları farklı 3 basamaklı: 3·3·2 = 18"
+    },
+    {
+     "id": "say5",
+     "title": "Seçme (Kombinasyon)",
+     "body": "Sıra ÖNEMSİZSE (takım, grup) seçme sayısı kullanılır. Kendine sor: 'Seçtiklerimin yerini değiştirince yeni durum oluşuyor mu?' Hayır → kombinasyon.",
+     "formula": "C(n, r) = n! / (r!·(n − r)!)    C(n, r) = C(n, n − r)",
+     "example": "5 kişiden 2'li takım: (5·4)/2 = 10"
+    },
+    {
+     "id": "say6",
+     "title": "Algoritma ve Değişken",
+     "body": "Algoritma, bir işi yapmak için SIRALI adımlardır. 'x ← x + 3' demek: x'in şimdiki değerine 3 ekle, sonucu yine x'e kaydet. Adımları yukarıdan aşağı TEK TEK uygula.",
+     "formula": "x ← 2 ;  x ← x + 3 (x = 5) ;  x ← 2·x (x = 10)",
+     "example": "Her satırdan sonra değişkenin yeni değerini yanına yaz."
+    },
+    {
+     "id": "say7",
+     "title": "Döngüler ve Koşullar",
+     "body": "'n kez tekrarla' bir DÖNGÜDÜR: içindeki adımlar n kere yapılır. 'eğer ... ise' bir KOŞULDUR: şart doğruysa çalışır. 'olduğu sürece' döngüsü şart bozulana kadar döner.",
+     "formula": "Döngüyü izlemek için tur tur tablo yap",
+     "example": "s ← 0; i 1'den 4'e: s ← s + i → s = 10"
+    },
+    {
+     "id": "say8",
+     "title": "Algoritmayı Fonksiyona Çevirme",
+     "body": "'Girdiyi 3 ile çarp, 2 ekle' → f(x) = 3x + 2. Sıra önemlidir: 'önce ekle sonra kare' (x + 2)² ile 'önce kare sonra ekle' x² + 2 farklıdır. Çıktıdan girdiyi bulmak için işlemleri TERSTEN ve TERSİYLE yap.",
+     "formula": "×3 sonra +2  ⇄  −2 sonra ÷3",
+     "example": "Çıktı 17 → 17 − 2 = 15 → 15 ÷ 3 = 5"
+    }
+   ],
+   "riddles": [
+    {
+     "story": "Kristal kilidin üstünde 7 parlayan kristal var. Kapı, herhangi 3 kristale aynı anda dokunulursa açılıyor.",
+     "q": "Kaç farklı 3'lü kristal seçimi vardır?",
+     "a": 35,
+     "hint": "Sıra önemsiz → C(7,3)",
+     "sol": "C(7,3) = (7·6·5)/(3·2·1) = 35"
+    },
+    {
+     "story": "Robotun ekranında kod: x ← 1 ; 5 kez tekrarla: x ← 2·x + 1 ; yazdır x",
+     "q": "Ekranda hangi sayı yazar?",
+     "a": 63,
+     "hint": "1 → 3 → 7 → ...",
+     "sol": "1 → 3 → 7 → 15 → 31 → 63"
+    }
+   ],
+   "outcomes": [
+    "Toplama ve çarpma yoluyla sayma stratejilerini kullanır.",
+    "Faktöriyel kavramını kullanarak sıralama (permütasyon) sayısını hesaplar.",
+    "Sıranın önemsiz olduğu durumlarda seçme (kombinasyon) sayısını hesaplar.",
+    "Değişken, döngü ve koşul içeren algoritmaları adım adım izler.",
+    "Bir problemi çözen algoritmayı fonksiyon olarak ifade eder ve tersini kurar."
+   ],
+   "single": false
+  },
+  {
+   "id": "analitik",
+   "no": 6,
+   "name": "Yanardağ",
+   "unit": "Tema 6 · Analitik İnceleme",
+   "emoji": "🌋",
+   "colors": [
+    "#1a0505",
+    "#6b1010",
+    "#ff5a1f"
+   ],
+   "accent": "#ffb347",
+   "story": "Yanardağın lav nehirleri koordinat düzlemi gibi akıyor. Noktalar arası uzaklığı, eğimi ve doğruların denklemini bilmeden karşıya geçemezsin!",
+   "gate": "Lav Köprüsü",
+   "boss": {
+    "name": "Lav Ejderhası",
+    "emoji": "🐉",
+    "taunt": "Eğimimi hesaplayamazsan lavın içine düşersin!"
+   },
+   "levels": [
+    {
+     "title": "İki Nokta Arası Uzaklık",
+     "gens": [
+      "a_dist"
+     ]
+    },
+    {
+     "title": "Orta & Bölen Nokta",
+     "gens": [
+      "a_ratio"
+     ]
+    },
+    {
+     "title": "Eğim ve Eğim Açısı",
+     "gens": [
+      "a_slope"
+     ]
+    },
+    {
+     "title": "Doğru Denklemi",
+     "gens": [
+      "a_line"
+     ]
+    },
+    {
+     "title": "Paralel · Dik · Kesişen",
+     "gens": [
+      "a_pos"
+     ]
+    }
+   ],
+   "lesson": [
+    {
+     "id": "an1",
+     "title": "Koordinat Düzlemi",
+     "body": "Her nokta (x, y) ile yazılır: önce yatay (x), sonra dikey (y). Sağa ve yukarı pozitif, sola ve aşağı negatif. Δx = x₂ − x₁ yatay değişim, Δy = y₂ − y₁ dikey değişimdir.",
+     "formula": "A(x₁, y₁), B(x₂, y₂)   ·   Δx = x₂ − x₁   ·   Δy = y₂ − y₁",
+     "example": "A(1, 2), B(4, 6) → Δx = 3, Δy = 4"
+    },
+    {
+     "id": "an2",
+     "title": "İki Nokta Arası Uzaklık",
+     "body": "Δx ve Δy dik kenar, |AB| hipotenüs olan bir dik üçgen düşün → Pisagor!",
+     "formula": "|AB| = √((x₂ − x₁)² + (y₂ − y₁)²)",
+     "example": "A(1, 2), B(4, 6) → √(9 + 16) = 5"
+    },
+    {
+     "id": "an3",
+     "title": "Orta Nokta ve Oranla Bölen Nokta",
+     "body": "Orta nokta koordinatların ortalamasıdır. [AB]'yi m : n oranında bölen P için AB'yi (m + n) eş parçaya böl, A'dan m parça ilerle.",
+     "formula": "Orta = ((x₁+x₂)/2, (y₁+y₂)/2)   ·   B = 2M − A",
+     "example": "A(2, 4), B(6, 10) → orta (4, 7)"
+    },
+    {
+     "id": "an4",
+     "title": "Eğim",
+     "body": "Eğim, doğrunun ne kadar DİK olduğunu söyler: dikey değişim / yatay değişim. Pozitif eğim ↗, negatif eğim ↘, yatay doğrunun eğimi 0.",
+     "formula": "m = (y₂ − y₁) / (x₂ − x₁)",
+     "example": "A(1, 2), B(3, 8) → m = 6/2 = 3"
+    },
+    {
+     "id": "an5",
+     "title": "Eğim Açısı",
+     "body": "Doğrunun x ekseninin pozitif yönüyle yaptığı açı α ise eğim = tan α. Dar açı → pozitif eğim, geniş açı → negatif eğim.",
+     "formula": "m = tan α  ·  tan 45° = 1  ·  tan 60° = √3  ·  tan 135° = −1",
+     "example": "Eğim açısı 45° → m = 1"
+    },
+    {
+     "id": "an6",
+     "title": "Doğru Denklemi",
+     "body": "Eğimi m olan ve y eksenini n'de kesen doğru y = mx + n. Bir nokta doğru üzerindeyse koordinatları denklemi sağlar. x eksenini kestiği yerde y = 0.",
+     "formula": "y = mx + n    ·    y − y₁ = m(x − x₁)",
+     "example": "m = 2, A(1, 5) → 5 = 2 + n → n = 3 → y = 2x + 3"
+    },
+    {
+     "id": "an7",
+     "title": "İki Doğrunun Konumu",
+     "body": "Eğimler EŞİT → paralel (kesişmez; n'ler de eşitse çakışık). Eğimler çarpımı −1 → DİK. Eğimler farklı → KESİŞİR; kesim noktası için denklemleri eşitle.",
+     "formula": "paralel: m₁ = m₂   ·   dik: m₁·m₂ = −1",
+     "example": "y = 2x + 1 ile y = −x/2 + 4 dik (2 · (−1/2) = −1)"
+    }
+   ],
+   "riddles": [
+    {
+     "story": "Lav köprüsünün iki ayağı A(1, 2) ve B(7, 10) noktalarında. 'Köprünün uzunluğu şifredir.'",
+     "q": "|AB| kaçtır?",
+     "a": 10,
+     "hint": "Δx = 6, Δy = 8",
+     "sol": "√(6² + 8²) = √100 = 10"
+    },
+    {
+     "story": "Ejderhanın inine giden yol (2, 3) noktasından (5, 15) noktasına tırmanıyor.",
+     "q": "Yolun eğimi kaçtır?",
+     "a": 4,
+     "hint": "Dikey değişim / yatay değişim",
+     "sol": "(15 − 3) / (5 − 2) = 12 / 3 = 4"
+    }
+   ],
+   "outcomes": [
+    "Koordinat düzleminde iki nokta arasındaki uzaklığı hesaplar.",
+    "Bir doğru parçasının orta noktasını ve verilen oranda bölen noktayı bulur.",
+    "İki noktadan geçen doğrunun eğimini ve eğim açısıyla ilişkisini açıklar.",
+    "Doğru denklemini yazar ve yorumlar.",
+    "İki doğrunun paralel, dik, kesişen veya çakışık olduğunu belirler."
+   ],
+   "single": false
+  },
+  {
+   "id": "olasilik",
+   "no": 7,
+   "name": "Yörünge İstasyonu",
+   "unit": "Tema 7 · Veriden Olasılığa",
+   "emoji": "🚀",
+   "colors": [
+    "#05060f",
+    "#16213e",
+    "#5c3ec2"
+   ],
+   "accent": "#7cf7ff",
+   "story": "Uzay istasyonunun alarm sistemi bazen yanlış alarm veriyor. Koşullu olasılık ve Bayes ile hangi alarmın gerçek olduğunu hesapla, istasyonu uzaylılardan koru!",
+   "gate": "Hava Kilidi",
+   "boss": {
+    "name": "Uzaylı Komutan",
+    "emoji": "👽",
+    "taunt": "Saldırma olasılığımı asla hesaplayamazsın, dünyalı!"
+   },
+   "levels": [
+    {
+     "title": "Olasılığa Giriş",
+     "gens": [
+      "c_prob1",
+      "c_prob2"
+     ]
+    },
+    {
+     "title": "Tablodan Olasılık",
+     "gens": [
+      "pr_table"
+     ]
+    },
+    {
+     "title": "Koşullu Olasılık",
+     "gens": [
+      "pr_cond"
+     ]
+    },
+    {
+     "title": "Bağımlı & Bağımsız",
+     "gens": [
+      "pr_dep"
+     ]
+    },
+    {
+     "title": "Bayes Radarı",
+     "gens": [
+      "pr_bayes"
+     ]
+    }
+   ],
+   "lesson": [
+    {
+     "id": "ol1",
+     "title": "Olasılık Nedir?",
+     "body": "Bir olayın olma şansı. Örnek uzay = tüm olası sonuçlar. Olasılık 0 ile 1 arasındadır: 0 imkânsız, 1 kesin. Bir olayın OLMAMA olasılığı 1 − P(A).",
+     "formula": "P(A) = istenen durum sayısı / tüm durum sayısı   ·   P(A') = 1 − P(A)",
+     "example": "Zarda çift: {2, 4, 6} → 3/6 = 1/2"
+    },
+    {
+     "id": "ol2",
+     "title": "Koşullu Olasılık",
+     "body": "'B olduğu BİLİNİYORSA A'nın olasılığı' P(A | B) yazılır. Bilgi geldiğinde örnek uzay KÜÇÜLÜR: artık sadece B'nin olduğu durumlara bakarız.",
+     "formula": "P(A | B) = P(A ∩ B) / P(B)",
+     "example": "Zar çift geldi biliniyor → {2,4,6} → 4 gelme olasılığı 1/3"
+    },
+    {
+     "id": "ol3",
+     "title": "Tablodan Koşullu Olasılık",
+     "body": "İki yönlü tabloda koşul hangi satır/sütunu gösteriyorsa SADECE oraya bak. Payda o satırın (sütunun) toplamı olur — bu, 2. temadaki koşullu göreli sıklığın ta kendisidir!",
+     "formula": "P(spor | kız) = (kız ve spor) / (kız toplamı)",
+     "example": "30 kızın 12'si spor → P = 12/30 = 2/5"
+    },
+    {
+     "id": "ol4",
+     "title": "Bağımlı ve Bağımsız Olaylar",
+     "body": "Bir olayın sonucu diğerini ETKİLEMİYORSA olaylar bağımsızdır (iki ayrı zar). Bağımsızsa olasılıklar çarpılır. Torbadan GERİ KOYMADAN çekmek ise bağımlıdır: ikinci çekilişte sayılar değişir.",
+     "formula": "Bağımsız ⇔ P(A ∩ B) = P(A) · P(B)",
+     "example": "Torba 3K 2M, geri koymadan: ilk K → ikinci K olasılığı 2/4"
+    },
+    {
+     "id": "ol5",
+     "title": "Toplam Olasılık",
+     "body": "Bir sonuca birden fazla yoldan ulaşılabiliyorsa, her yolun olasılığını (dal çarpımı) bul ve TOPLA. Ağaç diyagramı çizmek çok yardımcı olur.",
+     "formula": "P(K) = P(I)·P(K | I) + P(II)·P(K | II)",
+     "example": "½·(3/4) + ½·(1/4) = 1/2"
+    },
+    {
+     "id": "ol6",
+     "title": "Bayes Kuralı",
+     "body": "Sonucu gördükten sonra NEDENİ tahmin etmek: 'Top kırmızı geldi, hangi torbadandı?' İstenen yolun olasılığını TÜM yolların toplamına böl. İpucu: yüzdeleri 1000 kişilik sayılara çevir.",
+     "formula": "P(I | K) = P(I)·P(K | I) / P(K)",
+     "example": "1000 kişi: 40 gerçek pozitif, 60 yanlış pozitif → P(hasta | +) = 40/100"
+    }
+   ],
+   "riddles": [
+    {
+     "story": "Hava kilidinin ekranında bir zar: 'Atılan zarın ÇİFT geldiği biliniyor. 6 gelmiş olma olasılığı 1/? '",
+     "q": "Soru işareti yerine hangi sayı gelir?",
+     "a": 3,
+     "hint": "Yeni örnek uzay: {2, 4, 6}",
+     "sol": "{2, 4, 6} içinde 6 → 1/3 → şifre 3"
+    },
+    {
+     "story": "Alarm kaydı: 'Alarm 30 kez çaldı, bunların 24'ünde gerçekten uzaylı vardı.'",
+     "q": "Alarm çaldığında gerçekten uzaylı olma olasılığı yüzde kaçtır?",
+     "a": 80,
+     "hint": "24 / 30",
+     "sol": "24/30 = 0,8 → %80"
+    }
+   ],
+   "outcomes": [
+    "Bir olayın olasılığını ve tümleyenini hesaplar.",
+    "Koşullu olasılığı hesaplar ve iki yönlü tablolardan yorumlar.",
+    "Bağımlı ve bağımsız olayları ayırt eder.",
+    "Toplam olasılık ve Bayes kuralını kullanarak problemleri çözer."
+   ],
+   "single": false
+  },
+  {
+   "id": "final",
+   "no": 8,
+   "name": "Kaos Boyutu",
+   "unit": "FİNAL · Tüm 10. sınıf konuları",
+   "emoji": "🌀",
+   "colors": [
+    "#05010f",
+    "#2b0b4f",
+    "#00e5ff"
+   ],
+   "accent": "#ff4fd8",
+   "story": "Tüm kıtaların bossları yenildi ama gerçek düşman uyandı: Sonsuzluk Lordu! Bu boyutta TÜM konular karışık ve zor. Öğrendiğin her şeyi kullan.",
+   "gate": "Sonsuzluk Kapısı",
+   "boss": {
+    "name": "Sonsuzluk Lordu",
+    "emoji": "♾️",
+    "taunt": "Ben sonsuzum. Seni tüm konularla aynı anda yeneceğim!"
+   },
+   "levels": [
+    {
+     "title": "Geometri Fırtınası",
+     "gens": [
+      "g_trig",
+      "g_special",
+      "g_aux",
+      "g_area",
+      "g_law"
+     ]
+    },
+    {
+     "title": "Veri Kasırgası",
+     "gens": [
+      "st_table",
+      "st_rel",
+      "st_assoc",
+      "pr_table"
+     ]
+    },
+    {
+     "title": "Sayı Depremi",
+     "gens": [
+      "n_prime",
+      "n_div",
+      "n_gcd",
+      "n_divrule",
+      "n_rem"
+     ]
+    },
+    {
+     "title": "Fonksiyon Girdabı",
+     "gens": [
+      "f_qual",
+      "fq_parab",
+      "fq_sqrt",
+      "fq_rat",
+      "fq_inv",
+      "fq_eq"
+     ]
+    },
+    {
+     "title": "Algoritma Labirenti",
+     "gens": [
+      "s_perm",
+      "s_digits",
+      "c_select",
+      "al_trace",
+      "al_build"
+     ]
+    },
+    {
+     "title": "Analitik Lav",
+     "gens": [
+      "a_dist",
+      "a_ratio",
+      "a_slope",
+      "a_line",
+      "a_pos"
+     ]
+    },
+    {
+     "title": "Olasılık Yağmuru",
+     "gens": [
+      "pr_cond",
+      "pr_dep",
+      "pr_bayes",
+      "c_prob2"
+     ]
+    }
+   ],
+   "lesson": [
+    {
+     "id": "fin1",
+     "title": "Final Stratejisi",
+     "body": "1) Soruyu oku ve hangi TEMAYA ait olduğunu belirle. 2) O temanın formül kartını hatırla (Kavram Defteri!). 3) Verilenleri yaz. 4) Adım adım çöz, sonucu kontrol et.",
+     "formula": "Oku → Tanı → Formül → Çöz → Kontrol",
+     "example": "'Eğimi 2 olan doğru' → Analitik → m = 2"
+    },
+    {
+     "id": "fin2",
+     "title": "Temalar Arası Köprüler",
+     "body": "Konular birbirine bağlı: Pisagor hem dik üçgende hem iki nokta uzaklığında; tan hem trigonometride hem eğimde (m = tan α); koşullu göreli sıklık hem istatistikte hem koşullu olasılıkta karşına çıkar.",
+     "formula": "Pisagor ↔ uzaklık   ·   tan α ↔ eğim   ·   koşullu sıklık ↔ P(A | B)",
+     "example": "Eğim açısı 60° → m = tan 60° = √3"
+    }
+   ],
+   "riddles": [
+    {
+     "story": "Kaos kapısında üç parça: 'Şifre = (12 · sin 30°) + (6'nın asal çarpan sayısı) + EKOK(2, 5)'",
+     "q": "Şifre kaçtır?",
+     "a": 18,
+     "hint": "sin 30° = 1/2, 6 = 2·3, EKOK(2,5) = 10",
+     "sol": "12 · ½ = 6 → 6'nın asal çarpanları {2, 3} → 2 → EKOK(2, 5) = 10 → 6 + 2 + 10 = 18"
+    },
+    {
+     "story": "Son kilit: 'Şifre = (5 kişiden seçilen 2'li takım sayısı) × (y = 2x + 1 doğrusunun eğimi)'",
+     "q": "Şifre kaçtır?",
+     "a": 20,
+     "hint": "C(5, 2) = 10, eğim = 2",
+     "sol": "C(5,2) = 10, eğim 2 → 10 × 2 = 20"
+    }
+   ],
+   "outcomes": [
+    "10. sınıf matematiğinin yedi temasındaki kavramları birlikte kullanır.",
+    "Farklı temaları içeren çok adımlı problemleri çözer.",
+    "Zor düzeydeki sorularda strateji geliştirir ve çözümünü kontrol eder."
+   ],
+   "single": true
+  }
+ ]
+}
